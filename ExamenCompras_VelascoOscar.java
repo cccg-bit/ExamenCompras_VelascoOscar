@@ -60,7 +60,7 @@ public class ExamenCompras_VelascoOscar {
             clasificacion = "La compra es grande";
         }
         else{
-            clasificacion = "La compra es grande";
+            clasificacion = "La compra es pequeña";
         }
         return clasificacion;
     }
